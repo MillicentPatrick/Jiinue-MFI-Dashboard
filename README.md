@@ -1,36 +1,102 @@
 Jiinue MFI Project - Microfinance Analytics Dashboard
 https://assets/logo.png
 
-📊 Overview
-Jiinue MFI is a comprehensive microfinance analytics dashboard designed for Kenyan financial institutions. This Streamlit-based application provides real-time insights into portfolio performance, transaction monitoring, credit risk assessment, and regulatory compliance.
+# Jiinue MFI Dashboard 🇰🇪
 
-🚀 Features
-📈 Dashboard
-Portfolio Overview: Total clients, active loans, default rates
+A comprehensive, Streamlit-powered analytics dashboard designed specifically for Kenyan Microfinance Institutions (MFIs). This application provides real-time insights into portfolio performance, transaction monitoring, credit risk assessment (CRB), and regulatory compliance with the Central Bank of Kenya (CBK).
 
-Loan Product Distribution: Visual breakdown of business, agricultural, and emergency loans
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app-name.streamlit.app/) *<!-- Once deployed, add your live link here -->*
 
-CRB Score Analysis: Credit risk assessment and distribution
+![Jiinue MFI Dashboard Screenshot](assets/dashboard_preview.png) *<!-- Add a screenshot of your app -->*
 
-Risk Alerts: Identification of high-risk clients
+## 🚀 Features
 
-💳 Transaction Monitoring
-Real-time Analytics: Track transaction volumes and amounts
+- **📈 Portfolio Dashboard**: Monitor total clients, active loans, portfolio health, and product distribution.
+- **💳 Transaction Monitoring**: Analyze real-time transaction volumes, amounts, and patterns by location (Nairobi, Mombasa, Kisumu, Nakuru).
+- **📋 CRB Integration**: Perform client credit checks, risk tier classification (Fair, Good, Excellent), and blacklist monitoring.
+- **🛡️ Regulatory Compliance**: Adheres to CBK guidelines and Kenyan data protection regulations.
+- **⚙️ Enterprise-Ready**: Multi-language support (English & Swahili), data import/export, and a modular, extensible architecture.
 
-Date Filtering: Analyze transactions by custom date ranges
+## 🛠️ Tech Stack
 
-Geographic Analysis: Transaction patterns by location (Nairobi, Mombasa, Kisumu, Nakuru)
+- **Frontend**: `Streamlit`
+- **Visualization**: `Plotly`, `Streamlit` components
+- **Data Processing**: `Pandas`, `NumPy`
+- **Language**: `Python 3.8+`
+- **Deployment**: `Streamlit Community Cloud`
 
-Type Categorization: Deposit, withdrawal, and loan repayment analysis
+## 📁 Project Structure
+jiinue-mfi-dashboard/
+├── jiinuemfi.py # Main application
+├── requirements.txt # Dependencies
+├── README.md # This file
+├── .gitignore # Ignore sensitive files
+├── Assets/
+│ ├── cbk_guidelines.pdf # Regulatory docs (sample)
+│ └── logo.png # App logo
+├── data/
+│ ├── sample_transaction_df.csv # Sample data
+│ ├── sample_portfolio_df.csv
+│ ├── sample_credit_df.csv
+│ └── *.py # Data taxonomy files
+├── pages/ # Streamlit multi-page modules
+│ ├── Dashboard.py
+│ ├── Transactions.py
+│ ├── CRB_Check.py
+│ └── Settings.py
+└── utils/ # Core backend utilities
+├── data_loader.py
+├── credit_scoring.py # Risk algorithms
+├── fraud_detection.py
+├── translation.py # Swahili/English support
+└── generate_cbk_pdf.py # Report generation
 
-📋 CRB Check
-Client Credit Scoring: Individual client CRB score assessment
 
-Risk Tier Classification: Fair, Good, Excellent risk categorization
+## ⚡ Quick Start
 
-Regulatory Compliance: CBK guidelines and Kenyan microfinance regulations
+### Prerequisites
 
-Blacklist Monitoring: Client blacklist status checking
+- Python 3.8+
+- pip
+
+### Installation
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/your-username/jiinue-mfi-dashboard.git
+   cd jiinue-mfi-dashboard
+
+2.Create a virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: `venv\Scripts\activate`
+
+3.Install dependencies
+pip install -r requirements.txt
+
+4.Run the application
+streamlit run jiinuemfi.py
+The application will open in your browser at http://localhost:8501.
+
+📊 Data Schema
+The app is designed to work with CSVs containing the following columns:
+Transactions: TransactionID, ClientID, Amount, Date, Location, TransactionType
+
+Portfolio: LoanID, ClientID, LoanAmount, Status, Product
+
+Credit: ClientID, Name, CreditScore, Location, BusinessType
+
+Sample files are provided in the data/ directory.
+
+🎯 Impact & Use Case
+Jiinue MFI solves critical challenges for MFIs:
+
+Eliminates manual reporting, saving dozens of hours per week.
+
+Reduces portfolio risk through proactive CRB checks and anomaly detection.
+
+Ensures regulatory compliance with automated CBK-style reporting.
+
+Provides a 360° customer view for better loan product targeting and customer service.
 
 ⚙️ Settings
 Language Support: English and Swahili interface
@@ -42,163 +108,6 @@ System Configuration: Application settings and preferences
 🛠️ Installation
 Prerequisites
 Python 3.8+
-
-pip package manager
-
-Setup Instructions
-1.Clone the repository
-git clone <your-repository-url>
-cd "Jiinue MFI Project"
-2.Create virtual environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-3.Install dependencies
-pip install -r requirements.txt
-4.Prepare data files
- . Place your CSV files in the data/ directory:
-
--transaction_df.csv - Transaction data
-
--portfolio_df.csv - Loan portfolio data
-
--credit_df.csv - Client credit data
-
-5.Run the application
-streamlit run jiinuemfi.py
-
-📁 Project Structure
-Jiinue MFI Project/
-│── jiinuemfi.py              # Main application entry point
-│── README.md                 # Project documentation
-│── requirements.txt          # Python dependencies
-│
-├── Assets/
-│   ├── cbk_guidelines.pdf    # CBK regulatory document
-│   └── logo.png             # Application logo
-│
-├── data/
-│   ├── crb_taxonomy.py      # Credit Reference Bureau taxonomy
-│   ├── mpesa_taxonomy.py    # M-Pesa transaction codes
-│   ├── portfolio_df.csv     # Portfolio data
-│   ├── transaction_df.csv   # Transaction data
-│   ├── credit_df.csv        # Credit data
-│   └── loan_taxonomy.py     # Loan product taxonomy
-│
-├── Pages/
-│   ├── CRB_Check.py         # Credit bureau checks
-│   ├── Dashboard.py         # Main dashboard
-│   ├── Settings.py          # Application settings
-│   └── Transactions.py      # Transaction analysis
-│
-└── utils/
-    ├── ai_prompts.py        # AI/ML prompt templates
-    ├── auth.py              # Authentication utilities
-    ├── credit_scoring.py    # Credit scoring algorithms
-    ├── data_loader.py       # Data loading utilities
-    ├── fraud_detection.py   # Fraud detection logic
-    ├── generate_cbk_pdf.py  # PDF report generation
-    ├── mpesa_analyzer.py    # M-Pesa transaction analysis
-    ├── reports.py           # Reporting utilities
-    └── translation.py       # Translation services
-
-📊 Data Requirements
-Transaction Data (transaction_df.csv)
-TransactionID: Unique transaction identifier
-
-ClientID: Client identification number (format: JMC-XXXXX)
-
-Amount: Transaction amount in Kenyan Shillings
-
-Date: Transaction date and time
-
-Location: Transaction location (Nairobi, Mombasa, Kisumu, Nakuru)
-
-TransactionType: Type of transaction (Deposit, Withdrawal, LoanRepayment)
-
-Portfolio Data (portfolio_df.csv)
-LoanID: Unique loan identifier
-
-ClientID: Client identification number
-
-LoanAmount: Loan amount in KSH
-
-Status: Loan status (Active, Closed, Pending, Default)
-
-Product: Loan product type (Business Loan, Agri-Loan, Emergency Loan)
-
-Credit Data (credit_df.csv)
-ClientID: Client identification number
-
-Name: Client name
-
-CreditScore: CRB credit score (300-900)
-
-Location: Client location
-
-BusinessType: Type of business (Retail, Agriculture, Services, Manufacturing)
-
-🎯 Key Functionalities
-Data Processing
-Automated Data Loading: Dynamic CSV loading with column detection
-
-Kenyan-specific Processing: Date formatting, location mapping to counties
-
-Data Validation: Comprehensive error handling and fallback mechanisms
-
-Analytics & Visualization
-Interactive Charts: Plotly-based visualizations for trends and distributions
-
-Real-time Metrics: Live updating KPIs and performance indicators
-
-Filtering Capabilities: Date range and category-based filtering
-
-Risk Management
-Credit Scoring: CRB score analysis and risk categorization
-
-Default Prediction: Portfolio risk assessment
-
-Compliance Monitoring: Regulatory requirement tracking
-
-🌐 Language Support
-English: Default interface language
-
-Swahili: Localized Kenyan language support
-
-Dynamic Translation: Real-time language switching
-
-🔧 Configuration
-Environment Variables
-Create a .env file for configuration:
-DATABASE_URL=your_database_url
-SECRET_KEY=your_secret_key
-DEBUG_MODE=False
-
-Customization
-Modify utils/translation.py for additional languages
-
-Update Assets/ folder for branding changes
-
-Adjust risk thresholds in utils/credit_scoring.py
-
-🚦 Usage Guide
-Launch Application: Run streamlit run jiinuemfi.py
-
-Navigate Sections: Use sidebar to switch between dashboard, transactions, CRB check, and settings
-
-Filter Data: Use date pickers and dropdowns to refine analysis
-
-Export Reports: Generate PDF reports for regulatory compliance
-
-Monitor Alerts: Review risk alerts and take appropriate actions
-
-📈 Sample Data
-The application includes sample data generation for demonstration purposes. Sample data includes:
-
-100+ transactions across multiple locations
-
-20+ client profiles with credit scores
-
-15+ loan records across different products
 
 🛡️ Security Features
 Data encryption for sensitive information
@@ -260,7 +169,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 🤝 Contributing
 We welcome contributions! Please see our contributing guidelines for more information.
 
-🗺️ Roadmap
+🗺️Future Roadmap
 Mobile application development
 
 Advanced AI-powered risk assessment
@@ -271,4 +180,5 @@ Integration with Kenyan banking systems
 
 Expanded regulatory reporting capabilities
 --------------------------------------------------------------------------------------------------------------------------
+
 Jiinue MFI - Empowering Kenyan microfinance through data-driven insights 🇰🇪
