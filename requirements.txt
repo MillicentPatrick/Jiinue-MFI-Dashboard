@@ -1,0 +1,8 @@
+streamlit==1.28.0
+pandas==2.1.0
+plotly==5.15.0
+faker==18.11.2
+openai==1.3.0
+fpdf2==2.7.4
+pybase64==1.3.1
+python-dotenv

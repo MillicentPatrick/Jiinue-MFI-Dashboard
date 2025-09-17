@@ -1,0 +1,1001 @@
+,Branch,Product,LoanAmount_Ksh,InterestRate,Status,DisbursementDate
+0,Nairobi,Business Loan,38043,21.7,Active,2022-01-01
+1,Kisumu,Emergency Loan,135822,16.9,Default,2022-01-02
+2,Nairobi,Emergency Loan,129970,23.0,Active,2022-01-03
+3,Kisumu,Agri-Loan,107739,17.2,Active,2022-01-04
+4,Nairobi,Business Loan,81105,18.5,Active,2022-01-05
+5,Kisumu,Business Loan,124502,21.6,Active,2022-01-06
+6,Kisumu,Business Loan,26567,23.5,Active,2022-01-07
+7,Mombasa,Agri-Loan,6859,18.1,Active,2022-01-08
+8,Mombasa,Agri-Loan,31587,18.6,Active,2022-01-09
+9,Mombasa,Business Loan,82099,20.6,Active,2022-01-10
+10,Nairobi,Agri-Loan,68048,12.7,Repaid,2022-01-11
+11,Kisumu,Emergency Loan,81996,22.6,Active,2022-01-12
+12,Kisumu,Business Loan,133341,23.1,Active,2022-01-13
+13,Nairobi,Agri-Loan,128959,15.0,Active,2022-01-14
+14,Kisumu,Business Loan,78565,23.5,Active,2022-01-15
+15,Nairobi,Agri-Loan,12432,17.0,Active,2022-01-16
+16,Nairobi,Agri-Loan,99899,23.1,Active,2022-01-17
+17,Kisumu,Business Loan,114138,18.7,Active,2022-01-18
+18,Kisumu,Agri-Loan,148096,18.6,Repaid,2022-01-19
+19,Kisumu,Agri-Loan,78683,15.8,Repaid,2022-01-20
+20,Kisumu,Business Loan,39263,19.5,Active,2022-01-21
+21,Kisumu,Business Loan,30162,17.5,Default,2022-01-22
+22,Kisumu,Business Loan,149753,18.4,Active,2022-01-23
+23,Kisumu,Business Loan,109611,14.7,Active,2022-01-24
+24,Mombasa,Business Loan,93889,17.9,Active,2022-01-25
+25,Nairobi,Business Loan,51584,24.7,Active,2022-01-26
+26,Kisumu,Agri-Loan,28734,20.7,Active,2022-01-27
+27,Kisumu,Business Loan,37742,18.6,Repaid,2022-01-28
+28,Kisumu,Business Loan,48235,13.9,Active,2022-01-29
+29,Nairobi,Business Loan,69887,18.7,Active,2022-01-30
+30,Kisumu,Agri-Loan,146346,17.9,Default,2022-01-31
+31,Mombasa,Agri-Loan,101528,15.3,Active,2022-02-01
+32,Nairobi,Agri-Loan,56856,12.1,Active,2022-02-02
+33,Kisumu,Agri-Loan,114764,23.2,Repaid,2022-02-03
+34,Kisumu,Business Loan,112873,14.1,Repaid,2022-02-04
+35,Kisumu,Agri-Loan,29495,18.9,Default,2022-02-05
+36,Mombasa,Agri-Loan,9626,13.4,Default,2022-02-06
+37,Mombasa,Emergency Loan,141258,22.5,Active,2022-02-07
+38,Nairobi,Emergency Loan,46512,23.7,Default,2022-02-08
+39,Nairobi,Agri-Loan,64749,15.5,Active,2022-02-09
+40,Nairobi,Business Loan,29715,17.6,Active,2022-02-10
+41,Kisumu,Agri-Loan,18623,13.9,Active,2022-02-11
+42,Kisumu,Business Loan,22101,21.6,Repaid,2022-02-12
+43,Kisumu,Business Loan,40990,13.3,Default,2022-02-13
+44,Mombasa,Agri-Loan,63898,17.4,Active,2022-02-14
+45,Mombasa,Emergency Loan,140029,18.5,Active,2022-02-15
+46,Kisumu,Business Loan,92757,18.8,Active,2022-02-16
+47,Nairobi,Business Loan,115473,15.9,Active,2022-02-17
+48,Kisumu,Agri-Loan,108810,14.5,Repaid,2022-02-18
+49,Kisumu,Agri-Loan,81825,21.4,Active,2022-02-19
+50,Mombasa,Emergency Loan,105965,16.8,Repaid,2022-02-20
+51,Nairobi,Business Loan,120034,19.6,Default,2022-02-21
+52,Nairobi,Agri-Loan,15516,14.2,Active,2022-02-22
+53,Nairobi,Agri-Loan,39323,24.3,Active,2022-02-23
+54,Nairobi,Agri-Loan,136264,23.7,Default,2022-02-24
+55,Kisumu,Agri-Loan,100827,22.7,Active,2022-02-25
+56,Nairobi,Agri-Loan,135934,22.6,Default,2022-02-26
+57,Nairobi,Agri-Loan,55694,19.6,Active,2022-02-27
+58,Mombasa,Business Loan,144111,16.2,Active,2022-02-28
+59,Nairobi,Business Loan,114951,13.8,Active,2022-03-01
+60,Kisumu,Business Loan,99809,13.9,Active,2022-03-02
+61,Mombasa,Agri-Loan,41410,18.5,Active,2022-03-03
+62,Nairobi,Emergency Loan,22001,24.5,Active,2022-03-04
+63,Kisumu,Emergency Loan,88259,15.7,Default,2022-03-05
+64,Mombasa,Business Loan,71039,24.6,Default,2022-03-06
+65,Mombasa,Business Loan,89105,12.9,Active,2022-03-07
+66,Nairobi,Emergency Loan,91330,17.2,Active,2022-03-08
+67,Nairobi,Agri-Loan,141345,14.5,Default,2022-03-09
+68,Nairobi,Business Loan,7309,19.2,Active,2022-03-10
+69,Mombasa,Agri-Loan,149467,15.7,Active,2022-03-11
+70,Mombasa,Business Loan,119589,22.2,Active,2022-03-12
+71,Kisumu,Business Loan,145592,21.7,Active,2022-03-13
+72,Kisumu,Agri-Loan,57682,16.8,Default,2022-03-14
+73,Kisumu,Emergency Loan,49956,14.9,Active,2022-03-15
+74,Mombasa,Business Loan,33130,23.5,Repaid,2022-03-16
+75,Nairobi,Business Loan,20397,18.3,Active,2022-03-17
+76,Kisumu,Business Loan,45019,17.7,Active,2022-03-18
+77,Nairobi,Business Loan,78519,15.0,Active,2022-03-19
+78,Nairobi,Business Loan,63360,24.9,Active,2022-03-20
+79,Mombasa,Emergency Loan,108144,24.3,Repaid,2022-03-21
+80,Nairobi,Agri-Loan,138734,23.4,Active,2022-03-22
+81,Kisumu,Agri-Loan,75461,24.1,Default,2022-03-23
+82,Mombasa,Business Loan,146092,14.2,Repaid,2022-03-24
+83,Mombasa,Business Loan,123169,16.3,Default,2022-03-25
+84,Nairobi,Agri-Loan,76599,20.2,Active,2022-03-26
+85,Kisumu,Business Loan,45237,13.4,Default,2022-03-27
+86,Kisumu,Business Loan,48075,16.6,Repaid,2022-03-28
+87,Nairobi,Business Loan,127708,18.1,Active,2022-03-29
+88,Nairobi,Emergency Loan,48318,15.3,Default,2022-03-30
+89,Mombasa,Agri-Loan,112473,16.7,Active,2022-03-31
+90,Nairobi,Agri-Loan,69066,20.9,Default,2022-04-01
+91,Kisumu,Business Loan,31945,20.3,Active,2022-04-02
+92,Kisumu,Agri-Loan,17864,12.6,Default,2022-04-03
+93,Nairobi,Agri-Loan,122869,23.4,Active,2022-04-04
+94,Nairobi,Agri-Loan,77330,12.2,Repaid,2022-04-05
+95,Nairobi,Agri-Loan,122138,23.7,Default,2022-04-06
+96,Mombasa,Business Loan,95143,18.0,Default,2022-04-07
+97,Mombasa,Agri-Loan,79195,12.5,Active,2022-04-08
+98,Kisumu,Business Loan,36042,21.2,Active,2022-04-09
+99,Nairobi,Agri-Loan,87054,23.2,Active,2022-04-10
+100,Mombasa,Business Loan,49981,14.7,Active,2022-04-11
+101,Nairobi,Business Loan,129549,12.8,Active,2022-04-12
+102,Mombasa,Business Loan,57989,12.9,Active,2022-04-13
+103,Kisumu,Agri-Loan,120568,14.2,Repaid,2022-04-14
+104,Mombasa,Business Loan,30659,21.9,Default,2022-04-15
+105,Mombasa,Business Loan,148488,15.4,Active,2022-04-16
+106,Kisumu,Agri-Loan,105058,19.3,Active,2022-04-17
+107,Mombasa,Business Loan,58744,22.1,Active,2022-04-18
+108,Mombasa,Business Loan,31462,18.6,Active,2022-04-19
+109,Nairobi,Business Loan,60467,23.2,Repaid,2022-04-20
+110,Nairobi,Agri-Loan,134247,24.5,Active,2022-04-21
+111,Kisumu,Business Loan,120247,19.7,Active,2022-04-22
+112,Nairobi,Business Loan,116269,22.2,Repaid,2022-04-23
+113,Kisumu,Business Loan,95287,24.6,Repaid,2022-04-24
+114,Nairobi,Agri-Loan,54787,19.2,Default,2022-04-25
+115,Kisumu,Business Loan,128459,14.3,Active,2022-04-26
+116,Mombasa,Business Loan,90004,22.4,Default,2022-04-27
+117,Kisumu,Business Loan,74656,14.1,Repaid,2022-04-28
+118,Kisumu,Business Loan,6045,15.3,Default,2022-04-29
+119,Mombasa,Agri-Loan,100060,13.6,Repaid,2022-04-30
+120,Nairobi,Business Loan,134103,18.6,Active,2022-05-01
+121,Mombasa,Business Loan,50243,19.0,Repaid,2022-05-02
+122,Nairobi,Agri-Loan,139932,17.5,Default,2022-05-03
+123,Nairobi,Business Loan,54694,16.4,Default,2022-05-04
+124,Kisumu,Agri-Loan,18570,12.5,Active,2022-05-05
+125,Kisumu,Business Loan,128669,22.5,Repaid,2022-05-06
+126,Mombasa,Business Loan,81355,23.4,Repaid,2022-05-07
+127,Nairobi,Business Loan,54320,21.0,Active,2022-05-08
+128,Mombasa,Agri-Loan,66093,23.2,Default,2022-05-09
+129,Mombasa,Business Loan,131821,19.8,Repaid,2022-05-10
+130,Mombasa,Emergency Loan,44989,17.4,Active,2022-05-11
+131,Nairobi,Business Loan,81853,14.3,Active,2022-05-12
+132,Nairobi,Agri-Loan,44438,13.2,Active,2022-05-13
+133,Kisumu,Agri-Loan,30274,12.2,Active,2022-05-14
+134,Nairobi,Agri-Loan,7741,15.2,Active,2022-05-15
+135,Nairobi,Emergency Loan,81909,24.1,Active,2022-05-16
+136,Kisumu,Business Loan,20241,20.9,Active,2022-05-17
+137,Mombasa,Agri-Loan,60798,23.9,Default,2022-05-18
+138,Mombasa,Business Loan,7983,24.2,Active,2022-05-19
+139,Nairobi,Agri-Loan,45351,13.7,Default,2022-05-20
+140,Nairobi,Agri-Loan,111804,21.4,Active,2022-05-21
+141,Kisumu,Business Loan,53560,12.7,Default,2022-05-22
+142,Kisumu,Agri-Loan,54574,14.1,Default,2022-05-23
+143,Nairobi,Agri-Loan,107959,19.0,Active,2022-05-24
+144,Kisumu,Business Loan,110072,24.6,Repaid,2022-05-25
+145,Nairobi,Business Loan,142260,24.8,Active,2022-05-26
+146,Kisumu,Agri-Loan,136668,22.6,Active,2022-05-27
+147,Mombasa,Agri-Loan,125893,18.0,Default,2022-05-28
+148,Mombasa,Business Loan,50779,19.5,Active,2022-05-29
+149,Mombasa,Business Loan,74597,20.4,Repaid,2022-05-30
+150,Kisumu,Business Loan,35089,13.3,Repaid,2022-05-31
+151,Kisumu,Business Loan,125361,17.7,Default,2022-06-01
+152,Nairobi,Business Loan,62818,24.6,Repaid,2022-06-02
+153,Nairobi,Business Loan,24467,24.6,Active,2022-06-03
+154,Kisumu,Business Loan,103897,13.6,Active,2022-06-04
+155,Mombasa,Emergency Loan,58106,20.8,Active,2022-06-05
+156,Nairobi,Emergency Loan,130703,17.8,Active,2022-06-06
+157,Kisumu,Business Loan,64110,23.4,Active,2022-06-07
+158,Kisumu,Agri-Loan,109839,19.5,Active,2022-06-08
+159,Nairobi,Agri-Loan,45248,15.6,Repaid,2022-06-09
+160,Mombasa,Business Loan,117220,20.0,Repaid,2022-06-10
+161,Mombasa,Agri-Loan,19430,15.3,Default,2022-06-11
+162,Kisumu,Business Loan,116796,23.0,Repaid,2022-06-12
+163,Mombasa,Business Loan,68436,14.2,Active,2022-06-13
+164,Kisumu,Emergency Loan,47620,22.8,Default,2022-06-14
+165,Nairobi,Emergency Loan,55918,22.0,Default,2022-06-15
+166,Mombasa,Agri-Loan,133546,24.9,Repaid,2022-06-16
+167,Nairobi,Emergency Loan,6082,18.0,Repaid,2022-06-17
+168,Kisumu,Business Loan,28050,20.2,Active,2022-06-18
+169,Kisumu,Business Loan,83731,17.0,Repaid,2022-06-19
+170,Nairobi,Business Loan,8869,13.6,Active,2022-06-20
+171,Mombasa,Business Loan,90318,22.3,Active,2022-06-21
+172,Mombasa,Agri-Loan,35004,13.5,Repaid,2022-06-22
+173,Kisumu,Agri-Loan,60611,23.2,Active,2022-06-23
+174,Nairobi,Emergency Loan,75782,20.9,Active,2022-06-24
+175,Nairobi,Business Loan,109964,23.5,Active,2022-06-25
+176,Mombasa,Business Loan,70484,16.9,Active,2022-06-26
+177,Mombasa,Agri-Loan,117801,22.4,Default,2022-06-27
+178,Mombasa,Business Loan,121826,13.9,Active,2022-06-28
+179,Kisumu,Agri-Loan,11734,17.0,Active,2022-06-29
+180,Mombasa,Agri-Loan,31655,17.1,Active,2022-06-30
+181,Nairobi,Emergency Loan,20305,17.6,Active,2022-07-01
+182,Mombasa,Business Loan,131983,20.0,Repaid,2022-07-02
+183,Nairobi,Agri-Loan,132285,21.7,Active,2022-07-03
+184,Nairobi,Emergency Loan,13454,18.7,Default,2022-07-04
+185,Mombasa,Business Loan,83372,22.7,Repaid,2022-07-05
+186,Nairobi,Emergency Loan,63810,14.5,Active,2022-07-06
+187,Kisumu,Business Loan,30952,23.5,Active,2022-07-07
+188,Nairobi,Business Loan,31611,19.2,Active,2022-07-08
+189,Mombasa,Business Loan,49961,12.8,Repaid,2022-07-09
+190,Mombasa,Agri-Loan,78644,24.1,Repaid,2022-07-10
+191,Nairobi,Business Loan,137842,18.4,Active,2022-07-11
+192,Nairobi,Business Loan,10953,12.3,Repaid,2022-07-12
+193,Mombasa,Business Loan,45231,22.4,Repaid,2022-07-13
+194,Mombasa,Emergency Loan,143889,16.1,Active,2022-07-14
+195,Kisumu,Business Loan,98580,21.8,Default,2022-07-15
+196,Mombasa,Agri-Loan,82411,19.2,Active,2022-07-16
+197,Kisumu,Agri-Loan,74875,13.4,Active,2022-07-17
+198,Mombasa,Business Loan,85399,12.3,Active,2022-07-18
+199,Mombasa,Business Loan,131413,12.3,Active,2022-07-19
+200,Kisumu,Business Loan,79524,22.5,Active,2022-07-20
+201,Mombasa,Business Loan,7233,17.5,Repaid,2022-07-21
+202,Kisumu,Agri-Loan,78353,16.2,Active,2022-07-22
+203,Kisumu,Emergency Loan,16531,18.3,Active,2022-07-23
+204,Kisumu,Agri-Loan,15565,18.5,Repaid,2022-07-24
+205,Kisumu,Agri-Loan,145609,13.4,Active,2022-07-25
+206,Mombasa,Agri-Loan,145894,21.7,Active,2022-07-26
+207,Kisumu,Business Loan,24193,18.6,Active,2022-07-27
+208,Nairobi,Agri-Loan,75970,14.7,Active,2022-07-28
+209,Kisumu,Agri-Loan,90149,16.9,Active,2022-07-29
+210,Mombasa,Agri-Loan,114827,19.8,Active,2022-07-30
+211,Nairobi,Agri-Loan,14711,21.7,Active,2022-07-31
+212,Kisumu,Agri-Loan,44143,13.5,Default,2022-08-01
+213,Mombasa,Agri-Loan,81742,13.9,Default,2022-08-02
+214,Nairobi,Emergency Loan,14113,20.1,Active,2022-08-03
+215,Kisumu,Agri-Loan,7550,21.1,Active,2022-08-04
+216,Kisumu,Agri-Loan,100738,24.9,Active,2022-08-05
+217,Mombasa,Agri-Loan,109385,16.6,Active,2022-08-06
+218,Nairobi,Agri-Loan,114725,17.2,Active,2022-08-07
+219,Mombasa,Business Loan,5065,21.8,Active,2022-08-08
+220,Nairobi,Emergency Loan,48499,15.6,Active,2022-08-09
+221,Mombasa,Business Loan,142962,14.9,Active,2022-08-10
+222,Nairobi,Business Loan,74650,21.5,Default,2022-08-11
+223,Nairobi,Agri-Loan,119034,18.3,Active,2022-08-12
+224,Nairobi,Business Loan,106026,20.9,Repaid,2022-08-13
+225,Kisumu,Business Loan,14120,21.7,Active,2022-08-14
+226,Kisumu,Business Loan,119651,15.8,Default,2022-08-15
+227,Mombasa,Business Loan,100623,14.3,Active,2022-08-16
+228,Kisumu,Agri-Loan,95443,16.9,Active,2022-08-17
+229,Kisumu,Agri-Loan,88049,15.9,Default,2022-08-18
+230,Kisumu,Agri-Loan,93816,22.8,Repaid,2022-08-19
+231,Nairobi,Business Loan,78331,18.2,Default,2022-08-20
+232,Kisumu,Business Loan,25968,21.7,Active,2022-08-21
+233,Mombasa,Business Loan,127928,23.5,Active,2022-08-22
+234,Mombasa,Business Loan,125400,23.2,Default,2022-08-23
+235,Kisumu,Agri-Loan,130158,24.0,Repaid,2022-08-24
+236,Kisumu,Agri-Loan,49158,22.9,Active,2022-08-25
+237,Kisumu,Business Loan,116533,15.2,Active,2022-08-26
+238,Nairobi,Agri-Loan,92243,21.5,Default,2022-08-27
+239,Kisumu,Business Loan,114585,16.6,Default,2022-08-28
+240,Kisumu,Agri-Loan,51551,21.7,Default,2022-08-29
+241,Nairobi,Business Loan,140190,22.4,Repaid,2022-08-30
+242,Nairobi,Agri-Loan,105390,21.7,Default,2022-08-31
+243,Mombasa,Business Loan,22505,22.8,Active,2022-09-01
+244,Mombasa,Agri-Loan,77474,23.8,Active,2022-09-02
+245,Kisumu,Agri-Loan,113131,19.6,Active,2022-09-03
+246,Nairobi,Business Loan,83544,16.4,Active,2022-09-04
+247,Nairobi,Agri-Loan,78963,13.6,Default,2022-09-05
+248,Kisumu,Agri-Loan,115023,16.6,Active,2022-09-06
+249,Mombasa,Business Loan,121626,14.7,Repaid,2022-09-07
+250,Mombasa,Agri-Loan,104768,13.5,Default,2022-09-08
+251,Mombasa,Emergency Loan,78397,12.6,Active,2022-09-09
+252,Kisumu,Business Loan,136685,19.0,Active,2022-09-10
+253,Kisumu,Business Loan,74805,17.7,Repaid,2022-09-11
+254,Mombasa,Business Loan,40567,22.3,Default,2022-09-12
+255,Mombasa,Agri-Loan,119033,16.3,Default,2022-09-13
+256,Nairobi,Business Loan,146074,17.5,Default,2022-09-14
+257,Mombasa,Business Loan,13002,13.0,Repaid,2022-09-15
+258,Nairobi,Business Loan,64428,12.8,Default,2022-09-16
+259,Mombasa,Business Loan,95942,23.1,Default,2022-09-17
+260,Mombasa,Agri-Loan,91499,18.6,Active,2022-09-18
+261,Kisumu,Business Loan,24776,18.8,Active,2022-09-19
+262,Mombasa,Emergency Loan,96437,22.0,Default,2022-09-20
+263,Nairobi,Agri-Loan,5675,21.1,Default,2022-09-21
+264,Kisumu,Business Loan,65806,12.5,Active,2022-09-22
+265,Mombasa,Agri-Loan,66797,15.7,Active,2022-09-23
+266,Mombasa,Business Loan,92764,16.4,Active,2022-09-24
+267,Mombasa,Agri-Loan,138027,24.9,Repaid,2022-09-25
+268,Kisumu,Business Loan,86332,17.8,Repaid,2022-09-26
+269,Nairobi,Agri-Loan,134498,14.4,Active,2022-09-27
+270,Kisumu,Business Loan,38970,17.4,Default,2022-09-28
+271,Nairobi,Agri-Loan,39225,17.6,Active,2022-09-29
+272,Nairobi,Business Loan,25465,17.8,Default,2022-09-30
+273,Mombasa,Agri-Loan,69759,13.2,Active,2022-10-01
+274,Kisumu,Business Loan,35395,14.7,Active,2022-10-02
+275,Kisumu,Agri-Loan,63494,19.7,Default,2022-10-03
+276,Kisumu,Agri-Loan,139829,15.2,Active,2022-10-04
+277,Mombasa,Business Loan,44304,20.6,Default,2022-10-05
+278,Kisumu,Business Loan,129199,17.2,Active,2022-10-06
+279,Mombasa,Business Loan,100166,17.0,Active,2022-10-07
+280,Mombasa,Business Loan,111592,22.9,Default,2022-10-08
+281,Kisumu,Business Loan,45961,17.1,Active,2022-10-09
+282,Mombasa,Business Loan,66299,16.1,Active,2022-10-10
+283,Kisumu,Agri-Loan,103044,22.0,Default,2022-10-11
+284,Nairobi,Business Loan,10670,19.1,Active,2022-10-12
+285,Nairobi,Business Loan,47293,16.3,Active,2022-10-13
+286,Nairobi,Emergency Loan,141867,19.7,Default,2022-10-14
+287,Kisumu,Business Loan,57459,18.1,Active,2022-10-15
+288,Mombasa,Business Loan,94872,21.8,Active,2022-10-16
+289,Nairobi,Business Loan,119641,17.9,Active,2022-10-17
+290,Kisumu,Agri-Loan,66550,13.4,Active,2022-10-18
+291,Nairobi,Business Loan,68916,13.0,Active,2022-10-19
+292,Nairobi,Business Loan,47775,19.5,Repaid,2022-10-20
+293,Nairobi,Business Loan,16105,22.4,Repaid,2022-10-21
+294,Nairobi,Business Loan,32432,18.2,Active,2022-10-22
+295,Nairobi,Business Loan,123826,14.2,Active,2022-10-23
+296,Kisumu,Business Loan,67102,13.0,Active,2022-10-24
+297,Kisumu,Agri-Loan,75960,22.3,Repaid,2022-10-25
+298,Mombasa,Agri-Loan,28423,22.5,Active,2022-10-26
+299,Nairobi,Business Loan,143847,12.2,Active,2022-10-27
+300,Mombasa,Business Loan,57149,22.4,Active,2022-10-28
+301,Kisumu,Emergency Loan,92928,12.6,Repaid,2022-10-29
+302,Mombasa,Business Loan,136443,16.1,Active,2022-10-30
+303,Nairobi,Business Loan,111097,20.2,Default,2022-10-31
+304,Mombasa,Business Loan,13275,24.2,Active,2022-11-01
+305,Mombasa,Agri-Loan,101042,15.6,Active,2022-11-02
+306,Nairobi,Agri-Loan,111180,12.2,Active,2022-11-03
+307,Kisumu,Agri-Loan,56352,20.0,Default,2022-11-04
+308,Nairobi,Business Loan,10386,12.5,Active,2022-11-05
+309,Kisumu,Business Loan,108798,21.9,Default,2022-11-06
+310,Mombasa,Business Loan,32936,24.3,Repaid,2022-11-07
+311,Kisumu,Business Loan,117536,20.4,Repaid,2022-11-08
+312,Mombasa,Business Loan,129043,13.6,Default,2022-11-09
+313,Mombasa,Agri-Loan,23229,13.3,Active,2022-11-10
+314,Mombasa,Agri-Loan,113373,15.6,Active,2022-11-11
+315,Nairobi,Business Loan,62611,16.7,Repaid,2022-11-12
+316,Kisumu,Business Loan,51441,22.2,Active,2022-11-13
+317,Kisumu,Business Loan,34657,20.6,Default,2022-11-14
+318,Nairobi,Business Loan,123329,19.8,Repaid,2022-11-15
+319,Kisumu,Business Loan,80003,16.4,Active,2022-11-16
+320,Nairobi,Business Loan,72542,24.4,Default,2022-11-17
+321,Nairobi,Agri-Loan,68394,19.2,Default,2022-11-18
+322,Mombasa,Agri-Loan,32219,16.8,Active,2022-11-19
+323,Nairobi,Business Loan,36912,16.8,Repaid,2022-11-20
+324,Mombasa,Agri-Loan,71955,17.6,Default,2022-11-21
+325,Mombasa,Agri-Loan,62306,14.9,Active,2022-11-22
+326,Kisumu,Business Loan,30573,20.5,Active,2022-11-23
+327,Nairobi,Business Loan,32501,24.3,Active,2022-11-24
+328,Mombasa,Business Loan,112516,20.6,Repaid,2022-11-25
+329,Mombasa,Business Loan,131084,12.7,Default,2022-11-26
+330,Nairobi,Business Loan,77981,13.8,Active,2022-11-27
+331,Mombasa,Business Loan,98884,13.7,Active,2022-11-28
+332,Nairobi,Agri-Loan,145583,21.3,Repaid,2022-11-29
+333,Kisumu,Agri-Loan,106437,13.7,Active,2022-11-30
+334,Kisumu,Agri-Loan,121741,18.5,Repaid,2022-12-01
+335,Nairobi,Business Loan,17945,13.2,Active,2022-12-02
+336,Mombasa,Business Loan,109936,24.2,Active,2022-12-03
+337,Kisumu,Agri-Loan,85556,14.6,Repaid,2022-12-04
+338,Mombasa,Agri-Loan,21857,15.8,Repaid,2022-12-05
+339,Nairobi,Agri-Loan,69996,17.3,Default,2022-12-06
+340,Kisumu,Business Loan,38693,18.9,Active,2022-12-07
+341,Mombasa,Business Loan,14020,12.7,Active,2022-12-08
+342,Nairobi,Agri-Loan,27800,17.6,Repaid,2022-12-09
+343,Mombasa,Business Loan,34585,19.1,Default,2022-12-10
+344,Nairobi,Emergency Loan,35414,15.2,Active,2022-12-11
+345,Nairobi,Agri-Loan,28875,14.4,Active,2022-12-12
+346,Kisumu,Agri-Loan,130086,16.1,Active,2022-12-13
+347,Mombasa,Business Loan,101070,19.8,Active,2022-12-14
+348,Mombasa,Emergency Loan,68959,22.8,Active,2022-12-15
+349,Kisumu,Agri-Loan,114152,23.5,Active,2022-12-16
+350,Kisumu,Agri-Loan,135630,24.8,Active,2022-12-17
+351,Nairobi,Business Loan,72561,23.5,Active,2022-12-18
+352,Mombasa,Agri-Loan,100843,16.1,Default,2022-12-19
+353,Kisumu,Agri-Loan,25188,21.3,Active,2022-12-20
+354,Nairobi,Business Loan,96928,20.4,Repaid,2022-12-21
+355,Kisumu,Business Loan,65469,14.8,Active,2022-12-22
+356,Mombasa,Agri-Loan,103976,22.4,Active,2022-12-23
+357,Nairobi,Agri-Loan,34871,12.9,Active,2022-12-24
+358,Kisumu,Business Loan,55631,17.5,Active,2022-12-25
+359,Mombasa,Agri-Loan,132023,23.6,Default,2022-12-26
+360,Nairobi,Business Loan,146371,19.4,Repaid,2022-12-27
+361,Kisumu,Agri-Loan,66486,24.9,Active,2022-12-28
+362,Kisumu,Business Loan,128956,24.0,Active,2022-12-29
+363,Kisumu,Emergency Loan,120298,14.2,Default,2022-12-30
+364,Mombasa,Agri-Loan,16763,19.1,Active,2022-12-31
+365,Kisumu,Business Loan,132560,24.0,Default,2023-01-01
+366,Nairobi,Business Loan,120312,23.5,Default,2023-01-02
+367,Mombasa,Business Loan,73762,20.1,Active,2023-01-03
+368,Mombasa,Agri-Loan,22405,19.2,Active,2023-01-04
+369,Mombasa,Agri-Loan,146923,22.1,Active,2023-01-05
+370,Mombasa,Emergency Loan,117143,15.7,Default,2023-01-06
+371,Mombasa,Emergency Loan,53925,17.6,Repaid,2023-01-07
+372,Kisumu,Agri-Loan,44544,15.1,Default,2023-01-08
+373,Kisumu,Business Loan,43225,20.0,Active,2023-01-09
+374,Mombasa,Agri-Loan,134177,14.6,Active,2023-01-10
+375,Nairobi,Agri-Loan,103695,16.3,Active,2023-01-11
+376,Nairobi,Business Loan,60096,17.1,Repaid,2023-01-12
+377,Mombasa,Agri-Loan,69520,18.9,Active,2023-01-13
+378,Nairobi,Agri-Loan,72913,24.3,Default,2023-01-14
+379,Nairobi,Agri-Loan,139512,15.1,Active,2023-01-15
+380,Nairobi,Agri-Loan,85109,17.8,Active,2023-01-16
+381,Mombasa,Emergency Loan,97960,20.9,Active,2023-01-17
+382,Nairobi,Agri-Loan,119022,15.3,Default,2023-01-18
+383,Nairobi,Business Loan,35134,13.2,Repaid,2023-01-19
+384,Kisumu,Business Loan,90448,12.4,Repaid,2023-01-20
+385,Nairobi,Business Loan,23850,23.1,Default,2023-01-21
+386,Mombasa,Agri-Loan,63873,14.7,Active,2023-01-22
+387,Kisumu,Business Loan,144279,15.1,Active,2023-01-23
+388,Kisumu,Business Loan,143018,19.1,Active,2023-01-24
+389,Nairobi,Business Loan,76446,12.5,Active,2023-01-25
+390,Nairobi,Emergency Loan,110923,24.0,Active,2023-01-26
+391,Nairobi,Business Loan,51492,24.4,Repaid,2023-01-27
+392,Mombasa,Agri-Loan,137196,23.5,Active,2023-01-28
+393,Mombasa,Business Loan,132013,22.0,Active,2023-01-29
+394,Mombasa,Business Loan,6935,19.1,Repaid,2023-01-30
+395,Kisumu,Emergency Loan,80375,13.4,Active,2023-01-31
+396,Mombasa,Emergency Loan,78132,24.9,Repaid,2023-02-01
+397,Nairobi,Agri-Loan,146518,13.8,Active,2023-02-02
+398,Mombasa,Business Loan,58483,13.2,Active,2023-02-03
+399,Kisumu,Business Loan,146517,20.8,Active,2023-02-04
+400,Nairobi,Agri-Loan,95126,16.0,Active,2023-02-05
+401,Nairobi,Agri-Loan,54482,21.5,Active,2023-02-06
+402,Kisumu,Emergency Loan,17817,17.5,Repaid,2023-02-07
+403,Kisumu,Business Loan,81163,23.5,Active,2023-02-08
+404,Nairobi,Business Loan,30010,22.1,Active,2023-02-09
+405,Mombasa,Agri-Loan,105344,19.6,Active,2023-02-10
+406,Kisumu,Business Loan,131912,18.9,Active,2023-02-11
+407,Nairobi,Business Loan,33021,16.6,Repaid,2023-02-12
+408,Kisumu,Business Loan,86467,19.7,Active,2023-02-13
+409,Mombasa,Agri-Loan,138881,17.4,Active,2023-02-14
+410,Nairobi,Business Loan,42944,15.8,Repaid,2023-02-15
+411,Nairobi,Agri-Loan,125891,17.9,Default,2023-02-16
+412,Kisumu,Business Loan,149147,18.7,Repaid,2023-02-17
+413,Nairobi,Business Loan,93792,17.1,Default,2023-02-18
+414,Nairobi,Emergency Loan,124960,19.7,Repaid,2023-02-19
+415,Nairobi,Business Loan,128357,19.7,Active,2023-02-20
+416,Nairobi,Emergency Loan,117516,17.9,Active,2023-02-21
+417,Mombasa,Agri-Loan,145407,22.7,Active,2023-02-22
+418,Mombasa,Business Loan,95132,24.0,Repaid,2023-02-23
+419,Nairobi,Agri-Loan,120220,15.5,Repaid,2023-02-24
+420,Nairobi,Emergency Loan,99602,23.8,Repaid,2023-02-25
+421,Nairobi,Agri-Loan,88226,20.9,Active,2023-02-26
+422,Kisumu,Business Loan,30464,23.2,Active,2023-02-27
+423,Kisumu,Agri-Loan,50411,13.2,Default,2023-02-28
+424,Kisumu,Business Loan,136303,24.6,Active,2023-03-01
+425,Mombasa,Business Loan,125895,18.9,Active,2023-03-02
+426,Nairobi,Agri-Loan,118678,12.3,Active,2023-03-03
+427,Kisumu,Business Loan,116974,14.5,Active,2023-03-04
+428,Nairobi,Emergency Loan,140300,17.6,Default,2023-03-05
+429,Kisumu,Business Loan,118588,13.0,Active,2023-03-06
+430,Nairobi,Emergency Loan,16749,12.1,Active,2023-03-07
+431,Mombasa,Agri-Loan,134461,13.7,Default,2023-03-08
+432,Kisumu,Agri-Loan,74711,13.2,Active,2023-03-09
+433,Nairobi,Business Loan,44391,13.1,Active,2023-03-10
+434,Nairobi,Business Loan,63421,18.0,Repaid,2023-03-11
+435,Mombasa,Business Loan,63188,17.7,Active,2023-03-12
+436,Nairobi,Business Loan,97780,14.4,Repaid,2023-03-13
+437,Kisumu,Agri-Loan,85515,20.0,Active,2023-03-14
+438,Kisumu,Business Loan,121368,20.1,Active,2023-03-15
+439,Mombasa,Agri-Loan,63778,20.0,Default,2023-03-16
+440,Nairobi,Business Loan,86608,16.1,Active,2023-03-17
+441,Mombasa,Business Loan,5218,18.3,Repaid,2023-03-18
+442,Kisumu,Business Loan,24538,12.7,Repaid,2023-03-19
+443,Nairobi,Business Loan,7356,16.9,Repaid,2023-03-20
+444,Nairobi,Agri-Loan,42620,16.3,Active,2023-03-21
+445,Kisumu,Agri-Loan,39054,15.2,Active,2023-03-22
+446,Nairobi,Business Loan,96019,20.1,Active,2023-03-23
+447,Mombasa,Agri-Loan,100144,21.4,Active,2023-03-24
+448,Mombasa,Agri-Loan,23913,13.7,Default,2023-03-25
+449,Kisumu,Agri-Loan,112776,24.4,Repaid,2023-03-26
+450,Mombasa,Agri-Loan,52364,15.7,Active,2023-03-27
+451,Nairobi,Business Loan,96908,17.1,Active,2023-03-28
+452,Kisumu,Agri-Loan,57222,20.0,Active,2023-03-29
+453,Nairobi,Business Loan,86489,21.1,Active,2023-03-30
+454,Mombasa,Business Loan,149805,24.9,Default,2023-03-31
+455,Kisumu,Business Loan,95632,14.6,Repaid,2023-04-01
+456,Mombasa,Business Loan,92389,23.1,Active,2023-04-02
+457,Nairobi,Business Loan,98296,17.7,Active,2023-04-03
+458,Mombasa,Agri-Loan,32927,18.2,Active,2023-04-04
+459,Kisumu,Business Loan,13525,22.9,Active,2023-04-05
+460,Mombasa,Business Loan,19770,17.7,Default,2023-04-06
+461,Kisumu,Agri-Loan,98372,15.0,Default,2023-04-07
+462,Kisumu,Agri-Loan,107797,21.1,Default,2023-04-08
+463,Kisumu,Business Loan,138765,22.8,Repaid,2023-04-09
+464,Nairobi,Agri-Loan,7047,16.0,Repaid,2023-04-10
+465,Mombasa,Agri-Loan,132770,20.4,Default,2023-04-11
+466,Kisumu,Agri-Loan,9388,22.0,Repaid,2023-04-12
+467,Kisumu,Business Loan,123708,17.0,Active,2023-04-13
+468,Nairobi,Agri-Loan,127795,14.2,Active,2023-04-14
+469,Kisumu,Business Loan,106597,15.7,Default,2023-04-15
+470,Nairobi,Agri-Loan,144230,23.7,Repaid,2023-04-16
+471,Nairobi,Agri-Loan,120163,19.4,Repaid,2023-04-17
+472,Nairobi,Agri-Loan,24529,17.7,Active,2023-04-18
+473,Kisumu,Agri-Loan,31032,17.4,Repaid,2023-04-19
+474,Mombasa,Business Loan,28985,17.3,Active,2023-04-20
+475,Nairobi,Business Loan,61148,21.2,Active,2023-04-21
+476,Nairobi,Business Loan,48433,22.8,Active,2023-04-22
+477,Kisumu,Agri-Loan,121610,17.9,Active,2023-04-23
+478,Nairobi,Business Loan,53652,16.9,Repaid,2023-04-24
+479,Kisumu,Business Loan,139430,21.7,Active,2023-04-25
+480,Kisumu,Emergency Loan,144914,14.8,Repaid,2023-04-26
+481,Mombasa,Business Loan,93342,22.3,Repaid,2023-04-27
+482,Nairobi,Agri-Loan,62799,17.4,Repaid,2023-04-28
+483,Nairobi,Business Loan,61254,13.2,Active,2023-04-29
+484,Mombasa,Business Loan,64284,12.8,Default,2023-04-30
+485,Mombasa,Business Loan,79918,23.5,Active,2023-05-01
+486,Nairobi,Business Loan,109230,23.9,Repaid,2023-05-02
+487,Nairobi,Agri-Loan,81314,23.0,Active,2023-05-03
+488,Nairobi,Agri-Loan,90163,13.3,Active,2023-05-04
+489,Mombasa,Agri-Loan,60811,12.9,Active,2023-05-05
+490,Mombasa,Agri-Loan,119716,19.5,Default,2023-05-06
+491,Mombasa,Business Loan,96667,21.0,Repaid,2023-05-07
+492,Mombasa,Emergency Loan,53669,23.5,Active,2023-05-08
+493,Nairobi,Emergency Loan,77862,13.9,Active,2023-05-09
+494,Nairobi,Agri-Loan,126950,24.5,Active,2023-05-10
+495,Kisumu,Agri-Loan,38245,15.2,Active,2023-05-11
+496,Mombasa,Agri-Loan,53355,23.7,Active,2023-05-12
+497,Nairobi,Business Loan,32265,13.8,Repaid,2023-05-13
+498,Nairobi,Agri-Loan,16503,24.3,Default,2023-05-14
+499,Mombasa,Agri-Loan,106367,17.2,Default,2023-05-15
+500,Kisumu,Business Loan,48044,24.0,Active,2023-05-16
+501,Nairobi,Business Loan,9461,12.4,Repaid,2023-05-17
+502,Mombasa,Agri-Loan,52385,22.5,Active,2023-05-18
+503,Nairobi,Agri-Loan,7285,12.6,Active,2023-05-19
+504,Mombasa,Business Loan,23503,12.1,Default,2023-05-20
+505,Kisumu,Business Loan,25818,15.5,Active,2023-05-21
+506,Kisumu,Business Loan,146878,12.5,Active,2023-05-22
+507,Mombasa,Agri-Loan,51783,21.8,Active,2023-05-23
+508,Mombasa,Business Loan,79765,13.1,Repaid,2023-05-24
+509,Kisumu,Business Loan,91192,21.4,Repaid,2023-05-25
+510,Mombasa,Business Loan,13698,17.7,Repaid,2023-05-26
+511,Kisumu,Agri-Loan,138208,15.5,Active,2023-05-27
+512,Kisumu,Agri-Loan,24487,18.3,Default,2023-05-28
+513,Mombasa,Business Loan,50071,24.8,Repaid,2023-05-29
+514,Nairobi,Agri-Loan,133037,16.1,Default,2023-05-30
+515,Mombasa,Agri-Loan,66356,21.6,Active,2023-05-31
+516,Mombasa,Business Loan,51999,24.2,Active,2023-06-01
+517,Nairobi,Business Loan,22723,24.8,Active,2023-06-02
+518,Kisumu,Agri-Loan,116315,24.7,Repaid,2023-06-03
+519,Nairobi,Business Loan,86751,23.5,Active,2023-06-04
+520,Nairobi,Business Loan,81985,21.1,Active,2023-06-05
+521,Mombasa,Business Loan,18872,16.2,Active,2023-06-06
+522,Nairobi,Emergency Loan,142243,18.6,Active,2023-06-07
+523,Nairobi,Business Loan,119680,20.8,Active,2023-06-08
+524,Mombasa,Business Loan,124362,14.2,Active,2023-06-09
+525,Mombasa,Business Loan,110517,17.5,Repaid,2023-06-10
+526,Kisumu,Business Loan,83906,13.6,Default,2023-06-11
+527,Nairobi,Business Loan,33775,12.1,Active,2023-06-12
+528,Mombasa,Emergency Loan,21553,21.2,Active,2023-06-13
+529,Mombasa,Business Loan,146683,24.9,Default,2023-06-14
+530,Mombasa,Business Loan,142837,15.6,Active,2023-06-15
+531,Mombasa,Emergency Loan,94504,12.8,Default,2023-06-16
+532,Nairobi,Business Loan,58888,22.6,Active,2023-06-17
+533,Mombasa,Agri-Loan,34663,13.4,Repaid,2023-06-18
+534,Mombasa,Business Loan,75849,15.6,Active,2023-06-19
+535,Mombasa,Emergency Loan,59487,21.9,Active,2023-06-20
+536,Kisumu,Business Loan,117765,21.8,Active,2023-06-21
+537,Kisumu,Agri-Loan,36384,17.3,Active,2023-06-22
+538,Nairobi,Agri-Loan,93875,16.1,Active,2023-06-23
+539,Nairobi,Business Loan,26719,17.2,Active,2023-06-24
+540,Nairobi,Business Loan,18741,23.1,Repaid,2023-06-25
+541,Kisumu,Agri-Loan,149279,17.0,Active,2023-06-26
+542,Kisumu,Agri-Loan,76591,21.9,Default,2023-06-27
+543,Mombasa,Business Loan,134496,20.2,Active,2023-06-28
+544,Nairobi,Business Loan,143518,20.9,Active,2023-06-29
+545,Kisumu,Agri-Loan,132208,22.9,Active,2023-06-30
+546,Kisumu,Business Loan,103778,20.0,Repaid,2023-07-01
+547,Mombasa,Agri-Loan,124569,17.9,Active,2023-07-02
+548,Mombasa,Business Loan,139999,14.3,Default,2023-07-03
+549,Kisumu,Business Loan,134908,14.6,Default,2023-07-04
+550,Nairobi,Business Loan,121096,13.0,Default,2023-07-05
+551,Mombasa,Agri-Loan,21327,14.8,Repaid,2023-07-06
+552,Kisumu,Agri-Loan,18105,12.4,Active,2023-07-07
+553,Mombasa,Agri-Loan,143284,22.4,Active,2023-07-08
+554,Mombasa,Agri-Loan,72567,16.0,Repaid,2023-07-09
+555,Mombasa,Business Loan,89814,24.8,Repaid,2023-07-10
+556,Mombasa,Business Loan,121214,19.6,Default,2023-07-11
+557,Mombasa,Agri-Loan,90534,22.2,Active,2023-07-12
+558,Nairobi,Business Loan,138072,13.5,Active,2023-07-13
+559,Kisumu,Emergency Loan,87277,15.7,Default,2023-07-14
+560,Kisumu,Business Loan,97682,17.2,Repaid,2023-07-15
+561,Nairobi,Business Loan,112602,17.1,Repaid,2023-07-16
+562,Mombasa,Agri-Loan,49135,20.1,Active,2023-07-17
+563,Nairobi,Agri-Loan,146921,13.5,Repaid,2023-07-18
+564,Mombasa,Emergency Loan,7454,12.1,Default,2023-07-19
+565,Nairobi,Business Loan,58172,19.3,Default,2023-07-20
+566,Nairobi,Business Loan,100715,24.7,Active,2023-07-21
+567,Mombasa,Agri-Loan,128884,18.2,Active,2023-07-22
+568,Nairobi,Agri-Loan,77108,16.4,Active,2023-07-23
+569,Nairobi,Agri-Loan,25219,16.1,Repaid,2023-07-24
+570,Nairobi,Business Loan,17730,24.7,Default,2023-07-25
+571,Kisumu,Agri-Loan,117349,18.4,Repaid,2023-07-26
+572,Kisumu,Agri-Loan,93074,20.7,Repaid,2023-07-27
+573,Kisumu,Emergency Loan,78708,13.3,Active,2023-07-28
+574,Mombasa,Business Loan,124888,19.7,Active,2023-07-29
+575,Nairobi,Business Loan,9258,14.0,Active,2023-07-30
+576,Kisumu,Business Loan,62968,19.9,Active,2023-07-31
+577,Mombasa,Agri-Loan,15977,13.1,Repaid,2023-08-01
+578,Mombasa,Business Loan,87647,12.3,Active,2023-08-02
+579,Kisumu,Business Loan,7438,23.7,Default,2023-08-03
+580,Kisumu,Business Loan,20356,15.3,Active,2023-08-04
+581,Mombasa,Agri-Loan,15346,16.5,Active,2023-08-05
+582,Kisumu,Business Loan,26375,23.3,Active,2023-08-06
+583,Nairobi,Agri-Loan,20834,15.0,Active,2023-08-07
+584,Nairobi,Agri-Loan,100056,18.6,Active,2023-08-08
+585,Kisumu,Business Loan,13876,22.1,Active,2023-08-09
+586,Nairobi,Business Loan,105781,15.4,Active,2023-08-10
+587,Kisumu,Business Loan,51488,14.5,Active,2023-08-11
+588,Mombasa,Business Loan,65225,23.1,Repaid,2023-08-12
+589,Kisumu,Agri-Loan,30154,16.5,Active,2023-08-13
+590,Mombasa,Emergency Loan,125212,18.7,Default,2023-08-14
+591,Mombasa,Emergency Loan,116231,19.4,Default,2023-08-15
+592,Nairobi,Agri-Loan,63928,24.0,Active,2023-08-16
+593,Kisumu,Business Loan,38336,19.0,Active,2023-08-17
+594,Mombasa,Emergency Loan,24842,18.3,Active,2023-08-18
+595,Kisumu,Agri-Loan,131171,18.7,Active,2023-08-19
+596,Nairobi,Business Loan,104709,17.1,Repaid,2023-08-20
+597,Mombasa,Emergency Loan,25495,24.7,Repaid,2023-08-21
+598,Nairobi,Business Loan,21537,21.2,Default,2023-08-22
+599,Kisumu,Business Loan,73986,22.8,Active,2023-08-23
+600,Mombasa,Agri-Loan,92212,19.8,Active,2023-08-24
+601,Nairobi,Agri-Loan,52899,23.1,Default,2023-08-25
+602,Kisumu,Business Loan,139217,15.6,Active,2023-08-26
+603,Kisumu,Business Loan,136112,23.3,Default,2023-08-27
+604,Kisumu,Agri-Loan,76519,12.2,Active,2023-08-28
+605,Kisumu,Agri-Loan,73680,21.8,Default,2023-08-29
+606,Nairobi,Business Loan,133651,24.9,Active,2023-08-30
+607,Nairobi,Agri-Loan,14637,23.1,Repaid,2023-08-31
+608,Mombasa,Agri-Loan,18761,13.3,Active,2023-09-01
+609,Mombasa,Business Loan,111787,24.9,Repaid,2023-09-02
+610,Mombasa,Business Loan,121374,14.2,Active,2023-09-03
+611,Mombasa,Emergency Loan,20668,15.2,Repaid,2023-09-04
+612,Nairobi,Emergency Loan,18238,16.6,Active,2023-09-05
+613,Nairobi,Business Loan,58493,12.1,Repaid,2023-09-06
+614,Kisumu,Business Loan,68549,23.5,Active,2023-09-07
+615,Nairobi,Agri-Loan,107918,13.2,Default,2023-09-08
+616,Kisumu,Agri-Loan,84279,23.6,Default,2023-09-09
+617,Mombasa,Emergency Loan,19211,22.0,Default,2023-09-10
+618,Nairobi,Business Loan,5038,21.2,Default,2023-09-11
+619,Mombasa,Business Loan,84937,19.8,Active,2023-09-12
+620,Nairobi,Agri-Loan,148824,24.7,Active,2023-09-13
+621,Kisumu,Agri-Loan,118278,24.7,Repaid,2023-09-14
+622,Mombasa,Business Loan,134298,18.7,Default,2023-09-15
+623,Mombasa,Business Loan,22039,24.9,Active,2023-09-16
+624,Kisumu,Agri-Loan,23598,22.7,Default,2023-09-17
+625,Kisumu,Business Loan,109121,20.6,Default,2023-09-18
+626,Kisumu,Business Loan,13762,17.1,Active,2023-09-19
+627,Nairobi,Business Loan,51592,13.1,Repaid,2023-09-20
+628,Mombasa,Business Loan,16490,22.5,Active,2023-09-21
+629,Mombasa,Business Loan,138480,16.8,Active,2023-09-22
+630,Kisumu,Agri-Loan,27531,22.0,Default,2023-09-23
+631,Kisumu,Agri-Loan,64388,12.5,Default,2023-09-24
+632,Kisumu,Business Loan,9401,20.9,Active,2023-09-25
+633,Mombasa,Business Loan,100104,23.4,Default,2023-09-26
+634,Nairobi,Agri-Loan,31722,12.8,Active,2023-09-27
+635,Mombasa,Emergency Loan,143622,19.9,Repaid,2023-09-28
+636,Kisumu,Emergency Loan,105539,22.9,Default,2023-09-29
+637,Nairobi,Emergency Loan,135229,23.3,Default,2023-09-30
+638,Nairobi,Emergency Loan,48068,20.9,Repaid,2023-10-01
+639,Mombasa,Business Loan,79177,14.1,Repaid,2023-10-02
+640,Mombasa,Agri-Loan,35268,15.8,Repaid,2023-10-03
+641,Kisumu,Business Loan,100507,12.9,Default,2023-10-04
+642,Kisumu,Business Loan,113655,22.1,Active,2023-10-05
+643,Mombasa,Business Loan,90395,16.5,Active,2023-10-06
+644,Nairobi,Business Loan,46104,24.4,Active,2023-10-07
+645,Nairobi,Agri-Loan,14410,18.5,Active,2023-10-08
+646,Kisumu,Business Loan,21623,12.4,Active,2023-10-09
+647,Mombasa,Agri-Loan,27911,21.6,Active,2023-10-10
+648,Nairobi,Agri-Loan,146234,20.0,Active,2023-10-11
+649,Kisumu,Business Loan,85216,12.5,Active,2023-10-12
+650,Kisumu,Agri-Loan,55001,13.3,Active,2023-10-13
+651,Nairobi,Business Loan,62918,15.5,Active,2023-10-14
+652,Nairobi,Business Loan,93733,22.2,Repaid,2023-10-15
+653,Nairobi,Business Loan,91206,14.6,Active,2023-10-16
+654,Mombasa,Business Loan,117764,16.7,Active,2023-10-17
+655,Kisumu,Business Loan,9805,24.6,Active,2023-10-18
+656,Nairobi,Agri-Loan,24261,13.2,Repaid,2023-10-19
+657,Mombasa,Business Loan,107131,19.9,Active,2023-10-20
+658,Kisumu,Agri-Loan,131215,21.9,Active,2023-10-21
+659,Mombasa,Agri-Loan,23200,20.7,Repaid,2023-10-22
+660,Kisumu,Agri-Loan,137460,14.8,Active,2023-10-23
+661,Nairobi,Business Loan,102784,18.4,Default,2023-10-24
+662,Kisumu,Agri-Loan,113092,13.8,Repaid,2023-10-25
+663,Nairobi,Business Loan,40412,21.1,Active,2023-10-26
+664,Kisumu,Agri-Loan,35353,24.4,Active,2023-10-27
+665,Kisumu,Business Loan,124463,14.9,Active,2023-10-28
+666,Mombasa,Agri-Loan,85570,18.7,Repaid,2023-10-29
+667,Mombasa,Agri-Loan,32570,22.3,Active,2023-10-30
+668,Nairobi,Agri-Loan,20042,13.6,Repaid,2023-10-31
+669,Kisumu,Business Loan,141446,17.8,Default,2023-11-01
+670,Nairobi,Agri-Loan,44168,13.0,Active,2023-11-02
+671,Mombasa,Agri-Loan,8501,13.7,Active,2023-11-03
+672,Nairobi,Agri-Loan,131962,16.4,Repaid,2023-11-04
+673,Nairobi,Business Loan,65980,22.9,Default,2023-11-05
+674,Kisumu,Business Loan,5512,20.7,Active,2023-11-06
+675,Mombasa,Business Loan,25435,14.0,Active,2023-11-07
+676,Nairobi,Agri-Loan,56969,18.9,Repaid,2023-11-08
+677,Kisumu,Business Loan,139520,15.5,Repaid,2023-11-09
+678,Nairobi,Business Loan,110578,19.3,Default,2023-11-10
+679,Nairobi,Business Loan,143150,19.7,Active,2023-11-11
+680,Kisumu,Business Loan,71602,21.5,Repaid,2023-11-12
+681,Nairobi,Agri-Loan,49773,15.1,Active,2023-11-13
+682,Mombasa,Business Loan,107717,20.6,Default,2023-11-14
+683,Mombasa,Agri-Loan,14544,24.4,Active,2023-11-15
+684,Kisumu,Business Loan,49400,25.0,Default,2023-11-16
+685,Mombasa,Agri-Loan,104448,16.2,Repaid,2023-11-17
+686,Mombasa,Agri-Loan,124767,18.1,Default,2023-11-18
+687,Nairobi,Business Loan,5207,20.0,Active,2023-11-19
+688,Mombasa,Emergency Loan,21726,22.9,Active,2023-11-20
+689,Kisumu,Business Loan,73482,14.8,Repaid,2023-11-21
+690,Mombasa,Agri-Loan,20889,23.6,Default,2023-11-22
+691,Kisumu,Agri-Loan,113133,15.9,Active,2023-11-23
+692,Mombasa,Business Loan,83986,13.1,Active,2023-11-24
+693,Mombasa,Business Loan,129258,12.9,Active,2023-11-25
+694,Nairobi,Emergency Loan,68455,19.2,Repaid,2023-11-26
+695,Kisumu,Business Loan,70558,21.6,Repaid,2023-11-27
+696,Kisumu,Business Loan,87929,23.8,Active,2023-11-28
+697,Kisumu,Business Loan,103856,24.1,Active,2023-11-29
+698,Nairobi,Business Loan,69970,20.7,Default,2023-11-30
+699,Mombasa,Agri-Loan,71375,24.0,Active,2023-12-01
+700,Nairobi,Business Loan,73528,13.1,Active,2023-12-02
+701,Mombasa,Agri-Loan,56132,16.2,Repaid,2023-12-03
+702,Nairobi,Business Loan,54719,23.7,Active,2023-12-04
+703,Nairobi,Agri-Loan,131316,14.0,Repaid,2023-12-05
+704,Mombasa,Business Loan,105292,14.6,Default,2023-12-06
+705,Mombasa,Business Loan,131891,12.4,Active,2023-12-07
+706,Kisumu,Agri-Loan,37492,18.3,Active,2023-12-08
+707,Nairobi,Business Loan,89885,23.8,Active,2023-12-09
+708,Kisumu,Agri-Loan,64285,16.5,Default,2023-12-10
+709,Nairobi,Agri-Loan,85012,17.6,Repaid,2023-12-11
+710,Mombasa,Business Loan,97399,23.0,Active,2023-12-12
+711,Nairobi,Emergency Loan,5869,14.4,Active,2023-12-13
+712,Mombasa,Emergency Loan,39623,16.1,Default,2023-12-14
+713,Kisumu,Agri-Loan,108047,22.4,Active,2023-12-15
+714,Mombasa,Business Loan,26501,15.0,Active,2023-12-16
+715,Mombasa,Agri-Loan,23999,18.5,Active,2023-12-17
+716,Nairobi,Business Loan,20906,23.4,Active,2023-12-18
+717,Mombasa,Agri-Loan,138119,14.4,Active,2023-12-19
+718,Kisumu,Business Loan,8834,14.0,Active,2023-12-20
+719,Nairobi,Agri-Loan,60066,16.1,Default,2023-12-21
+720,Kisumu,Business Loan,12160,16.6,Repaid,2023-12-22
+721,Mombasa,Business Loan,10972,24.5,Active,2023-12-23
+722,Nairobi,Agri-Loan,140068,12.4,Active,2023-12-24
+723,Nairobi,Business Loan,77277,13.8,Default,2023-12-25
+724,Kisumu,Business Loan,22922,19.8,Repaid,2023-12-26
+725,Kisumu,Emergency Loan,142160,14.8,Active,2023-12-27
+726,Nairobi,Business Loan,14230,23.7,Active,2023-12-28
+727,Kisumu,Business Loan,51222,21.9,Active,2023-12-29
+728,Kisumu,Business Loan,31473,14.1,Repaid,2023-12-30
+729,Nairobi,Business Loan,140236,21.7,Active,2023-12-31
+730,Kisumu,Business Loan,59245,12.4,Default,2024-01-01
+731,Nairobi,Business Loan,107646,21.2,Repaid,2024-01-02
+732,Nairobi,Agri-Loan,131871,24.4,Default,2024-01-03
+733,Mombasa,Business Loan,36754,19.3,Default,2024-01-04
+734,Mombasa,Agri-Loan,74891,12.0,Active,2024-01-05
+735,Mombasa,Business Loan,144891,17.7,Repaid,2024-01-06
+736,Mombasa,Business Loan,76148,12.4,Active,2024-01-07
+737,Nairobi,Agri-Loan,132443,16.0,Active,2024-01-08
+738,Nairobi,Emergency Loan,127283,23.3,Active,2024-01-09
+739,Nairobi,Agri-Loan,121761,18.1,Active,2024-01-10
+740,Kisumu,Business Loan,62628,16.8,Repaid,2024-01-11
+741,Nairobi,Agri-Loan,42872,20.8,Active,2024-01-12
+742,Nairobi,Business Loan,92807,12.6,Active,2024-01-13
+743,Nairobi,Agri-Loan,102196,18.5,Active,2024-01-14
+744,Nairobi,Business Loan,126151,13.9,Active,2024-01-15
+745,Mombasa,Agri-Loan,147102,14.6,Repaid,2024-01-16
+746,Kisumu,Agri-Loan,11706,12.7,Active,2024-01-17
+747,Nairobi,Business Loan,13291,19.8,Active,2024-01-18
+748,Mombasa,Emergency Loan,100626,22.7,Repaid,2024-01-19
+749,Mombasa,Agri-Loan,133550,14.4,Active,2024-01-20
+750,Nairobi,Agri-Loan,126512,12.1,Active,2024-01-21
+751,Nairobi,Agri-Loan,95369,14.6,Active,2024-01-22
+752,Kisumu,Emergency Loan,7582,14.0,Default,2024-01-23
+753,Nairobi,Agri-Loan,84030,16.4,Active,2024-01-24
+754,Kisumu,Agri-Loan,87953,13.3,Repaid,2024-01-25
+755,Nairobi,Business Loan,137349,14.9,Default,2024-01-26
+756,Mombasa,Business Loan,70939,15.1,Repaid,2024-01-27
+757,Kisumu,Business Loan,50073,22.9,Active,2024-01-28
+758,Mombasa,Agri-Loan,146228,13.7,Active,2024-01-29
+759,Nairobi,Business Loan,85021,24.4,Active,2024-01-30
+760,Nairobi,Business Loan,68456,16.5,Active,2024-01-31
+761,Mombasa,Agri-Loan,80569,24.7,Active,2024-02-01
+762,Mombasa,Agri-Loan,132941,15.3,Repaid,2024-02-02
+763,Nairobi,Agri-Loan,37767,20.3,Active,2024-02-03
+764,Nairobi,Agri-Loan,27623,18.7,Active,2024-02-04
+765,Kisumu,Business Loan,136473,20.6,Active,2024-02-05
+766,Nairobi,Business Loan,22958,13.1,Active,2024-02-06
+767,Kisumu,Agri-Loan,145650,18.1,Default,2024-02-07
+768,Kisumu,Business Loan,145859,20.2,Active,2024-02-08
+769,Mombasa,Emergency Loan,148983,24.3,Active,2024-02-09
+770,Nairobi,Business Loan,10134,19.3,Active,2024-02-10
+771,Kisumu,Agri-Loan,121090,19.4,Repaid,2024-02-11
+772,Kisumu,Agri-Loan,84341,14.5,Repaid,2024-02-12
+773,Kisumu,Business Loan,68830,18.7,Active,2024-02-13
+774,Mombasa,Business Loan,129420,15.1,Repaid,2024-02-14
+775,Kisumu,Emergency Loan,143615,13.7,Repaid,2024-02-15
+776,Kisumu,Agri-Loan,35270,20.7,Active,2024-02-16
+777,Mombasa,Business Loan,139864,20.7,Default,2024-02-17
+778,Kisumu,Business Loan,8948,22.5,Default,2024-02-18
+779,Kisumu,Agri-Loan,48674,13.6,Active,2024-02-19
+780,Kisumu,Agri-Loan,83192,16.1,Repaid,2024-02-20
+781,Nairobi,Business Loan,31512,15.4,Repaid,2024-02-21
+782,Kisumu,Agri-Loan,126705,17.6,Active,2024-02-22
+783,Kisumu,Agri-Loan,24869,24.1,Active,2024-02-23
+784,Kisumu,Emergency Loan,109295,20.8,Repaid,2024-02-24
+785,Mombasa,Agri-Loan,44506,14.6,Active,2024-02-25
+786,Mombasa,Agri-Loan,10564,22.5,Active,2024-02-26
+787,Mombasa,Agri-Loan,15298,14.3,Active,2024-02-27
+788,Mombasa,Business Loan,16107,14.0,Repaid,2024-02-28
+789,Nairobi,Business Loan,19581,19.6,Default,2024-02-29
+790,Kisumu,Agri-Loan,119117,13.5,Active,2024-03-01
+791,Mombasa,Business Loan,58440,18.6,Repaid,2024-03-02
+792,Kisumu,Business Loan,73731,19.6,Active,2024-03-03
+793,Mombasa,Business Loan,28192,24.7,Active,2024-03-04
+794,Nairobi,Business Loan,131777,14.4,Active,2024-03-05
+795,Nairobi,Agri-Loan,144353,18.5,Active,2024-03-06
+796,Kisumu,Business Loan,109967,21.4,Active,2024-03-07
+797,Kisumu,Emergency Loan,31944,14.0,Default,2024-03-08
+798,Nairobi,Business Loan,38530,21.0,Active,2024-03-09
+799,Nairobi,Business Loan,141842,12.4,Active,2024-03-10
+800,Nairobi,Agri-Loan,89548,21.3,Active,2024-03-11
+801,Kisumu,Business Loan,102319,14.3,Active,2024-03-12
+802,Nairobi,Agri-Loan,96864,12.1,Active,2024-03-13
+803,Nairobi,Business Loan,90943,14.7,Default,2024-03-14
+804,Mombasa,Business Loan,133563,14.7,Repaid,2024-03-15
+805,Nairobi,Agri-Loan,26760,15.8,Active,2024-03-16
+806,Kisumu,Business Loan,93861,13.5,Default,2024-03-17
+807,Kisumu,Agri-Loan,97971,12.0,Default,2024-03-18
+808,Kisumu,Agri-Loan,96660,14.3,Active,2024-03-19
+809,Nairobi,Business Loan,87996,18.0,Active,2024-03-20
+810,Nairobi,Agri-Loan,143877,22.4,Repaid,2024-03-21
+811,Nairobi,Emergency Loan,67525,19.1,Active,2024-03-22
+812,Nairobi,Agri-Loan,65718,15.4,Active,2024-03-23
+813,Kisumu,Agri-Loan,85065,18.5,Active,2024-03-24
+814,Nairobi,Business Loan,86619,18.9,Repaid,2024-03-25
+815,Nairobi,Business Loan,88528,14.2,Active,2024-03-26
+816,Mombasa,Business Loan,52674,24.2,Active,2024-03-27
+817,Mombasa,Business Loan,83498,12.7,Active,2024-03-28
+818,Kisumu,Business Loan,73570,21.4,Active,2024-03-29
+819,Kisumu,Business Loan,125173,24.8,Active,2024-03-30
+820,Kisumu,Business Loan,10886,20.1,Repaid,2024-03-31
+821,Mombasa,Business Loan,8986,21.3,Active,2024-04-01
+822,Mombasa,Business Loan,110096,15.3,Active,2024-04-02
+823,Kisumu,Business Loan,22684,13.3,Active,2024-04-03
+824,Kisumu,Agri-Loan,147287,20.1,Active,2024-04-04
+825,Nairobi,Business Loan,18562,17.2,Default,2024-04-05
+826,Mombasa,Business Loan,62271,16.0,Repaid,2024-04-06
+827,Kisumu,Agri-Loan,148393,23.4,Active,2024-04-07
+828,Nairobi,Business Loan,39693,20.3,Default,2024-04-08
+829,Kisumu,Business Loan,73411,14.7,Repaid,2024-04-09
+830,Mombasa,Business Loan,82749,12.0,Default,2024-04-10
+831,Nairobi,Business Loan,72280,12.7,Active,2024-04-11
+832,Kisumu,Agri-Loan,98475,14.0,Active,2024-04-12
+833,Mombasa,Agri-Loan,91428,15.0,Repaid,2024-04-13
+834,Mombasa,Agri-Loan,66420,16.0,Active,2024-04-14
+835,Nairobi,Agri-Loan,51069,14.5,Repaid,2024-04-15
+836,Nairobi,Agri-Loan,74582,24.1,Active,2024-04-16
+837,Kisumu,Agri-Loan,37666,17.4,Repaid,2024-04-17
+838,Nairobi,Emergency Loan,76172,20.8,Default,2024-04-18
+839,Nairobi,Business Loan,124264,16.1,Repaid,2024-04-19
+840,Kisumu,Agri-Loan,92701,15.1,Active,2024-04-20
+841,Kisumu,Agri-Loan,20150,19.6,Active,2024-04-21
+842,Nairobi,Business Loan,141643,16.4,Active,2024-04-22
+843,Mombasa,Agri-Loan,99647,12.9,Repaid,2024-04-23
+844,Mombasa,Agri-Loan,22494,20.2,Active,2024-04-24
+845,Kisumu,Agri-Loan,51466,14.5,Active,2024-04-25
+846,Mombasa,Business Loan,55256,18.9,Active,2024-04-26
+847,Nairobi,Agri-Loan,80397,24.2,Default,2024-04-27
+848,Mombasa,Business Loan,109456,17.6,Default,2024-04-28
+849,Kisumu,Agri-Loan,133053,13.4,Default,2024-04-29
+850,Kisumu,Business Loan,76127,16.8,Default,2024-04-30
+851,Mombasa,Agri-Loan,12633,24.6,Repaid,2024-05-01
+852,Nairobi,Business Loan,144257,22.4,Active,2024-05-02
+853,Kisumu,Agri-Loan,143354,24.1,Repaid,2024-05-03
+854,Mombasa,Business Loan,35833,15.7,Active,2024-05-04
+855,Mombasa,Business Loan,9409,20.7,Active,2024-05-05
+856,Mombasa,Business Loan,133738,19.6,Active,2024-05-06
+857,Nairobi,Business Loan,27220,13.9,Default,2024-05-07
+858,Kisumu,Business Loan,36994,13.4,Active,2024-05-08
+859,Mombasa,Business Loan,31974,23.7,Active,2024-05-09
+860,Nairobi,Agri-Loan,121612,17.1,Repaid,2024-05-10
+861,Kisumu,Business Loan,124397,15.3,Active,2024-05-11
+862,Mombasa,Business Loan,35797,22.7,Active,2024-05-12
+863,Mombasa,Agri-Loan,53301,22.6,Active,2024-05-13
+864,Mombasa,Business Loan,114602,12.7,Active,2024-05-14
+865,Kisumu,Business Loan,62188,14.7,Active,2024-05-15
+866,Nairobi,Business Loan,125990,20.8,Default,2024-05-16
+867,Mombasa,Business Loan,63677,19.2,Active,2024-05-17
+868,Kisumu,Emergency Loan,99811,16.0,Active,2024-05-18
+869,Mombasa,Business Loan,89657,18.3,Active,2024-05-19
+870,Kisumu,Business Loan,95394,20.4,Active,2024-05-20
+871,Kisumu,Business Loan,36331,13.9,Active,2024-05-21
+872,Kisumu,Agri-Loan,114263,15.1,Active,2024-05-22
+873,Mombasa,Agri-Loan,89828,23.6,Active,2024-05-23
+874,Mombasa,Business Loan,76704,12.0,Active,2024-05-24
+875,Kisumu,Agri-Loan,16713,17.0,Active,2024-05-25
+876,Mombasa,Agri-Loan,89038,20.5,Default,2024-05-26
+877,Kisumu,Agri-Loan,17585,15.3,Repaid,2024-05-27
+878,Kisumu,Business Loan,15538,16.9,Active,2024-05-28
+879,Kisumu,Business Loan,23893,20.0,Active,2024-05-29
+880,Mombasa,Agri-Loan,135756,22.5,Default,2024-05-30
+881,Kisumu,Business Loan,81643,22.7,Default,2024-05-31
+882,Nairobi,Agri-Loan,30588,17.7,Active,2024-06-01
+883,Mombasa,Agri-Loan,140877,23.7,Active,2024-06-02
+884,Kisumu,Emergency Loan,23534,21.1,Default,2024-06-03
+885,Kisumu,Business Loan,132047,18.5,Active,2024-06-04
+886,Mombasa,Agri-Loan,44515,22.1,Default,2024-06-05
+887,Nairobi,Business Loan,37755,19.1,Active,2024-06-06
+888,Mombasa,Business Loan,115180,13.8,Active,2024-06-07
+889,Nairobi,Agri-Loan,9003,19.0,Active,2024-06-08
+890,Nairobi,Business Loan,90856,12.4,Active,2024-06-09
+891,Kisumu,Business Loan,149538,23.8,Active,2024-06-10
+892,Kisumu,Business Loan,60679,13.8,Default,2024-06-11
+893,Mombasa,Emergency Loan,55726,18.0,Repaid,2024-06-12
+894,Nairobi,Business Loan,12560,24.3,Active,2024-06-13
+895,Mombasa,Agri-Loan,37952,19.5,Active,2024-06-14
+896,Nairobi,Agri-Loan,57673,13.7,Repaid,2024-06-15
+897,Nairobi,Agri-Loan,148772,12.6,Active,2024-06-16
+898,Kisumu,Agri-Loan,89954,12.6,Default,2024-06-17
+899,Nairobi,Business Loan,80385,18.8,Active,2024-06-18
+900,Nairobi,Agri-Loan,29391,20.0,Active,2024-06-19
+901,Nairobi,Business Loan,139183,24.1,Active,2024-06-20
+902,Mombasa,Agri-Loan,112501,14.9,Active,2024-06-21
+903,Kisumu,Business Loan,147711,14.8,Active,2024-06-22
+904,Nairobi,Business Loan,44195,21.0,Active,2024-06-23
+905,Nairobi,Business Loan,19899,22.3,Repaid,2024-06-24
+906,Mombasa,Business Loan,139187,14.1,Active,2024-06-25
+907,Mombasa,Business Loan,128827,12.1,Default,2024-06-26
+908,Kisumu,Business Loan,87111,18.5,Repaid,2024-06-27
+909,Nairobi,Agri-Loan,134267,17.3,Default,2024-06-28
+910,Mombasa,Agri-Loan,146855,15.6,Active,2024-06-29
+911,Mombasa,Business Loan,11166,19.0,Active,2024-06-30
+912,Mombasa,Agri-Loan,109435,15.3,Default,2024-07-01
+913,Mombasa,Agri-Loan,13925,14.6,Active,2024-07-02
+914,Kisumu,Agri-Loan,41015,24.4,Default,2024-07-03
+915,Nairobi,Agri-Loan,144924,22.0,Active,2024-07-04
+916,Kisumu,Agri-Loan,44207,16.5,Active,2024-07-05
+917,Nairobi,Emergency Loan,147801,14.1,Active,2024-07-06
+918,Nairobi,Business Loan,99433,17.2,Default,2024-07-07
+919,Mombasa,Agri-Loan,26087,24.8,Active,2024-07-08
+920,Kisumu,Business Loan,144317,17.2,Active,2024-07-09
+921,Mombasa,Business Loan,112922,23.4,Active,2024-07-10
+922,Mombasa,Business Loan,122872,16.0,Active,2024-07-11
+923,Kisumu,Agri-Loan,96766,13.9,Repaid,2024-07-12
+924,Nairobi,Business Loan,121214,16.9,Repaid,2024-07-13
+925,Kisumu,Business Loan,120852,15.8,Default,2024-07-14
+926,Mombasa,Business Loan,77076,22.7,Active,2024-07-15
+927,Nairobi,Business Loan,101224,20.5,Active,2024-07-16
+928,Nairobi,Business Loan,103701,12.7,Active,2024-07-17
+929,Mombasa,Business Loan,7663,20.3,Default,2024-07-18
+930,Mombasa,Business Loan,116543,13.3,Active,2024-07-19
+931,Kisumu,Agri-Loan,128894,24.8,Repaid,2024-07-20
+932,Kisumu,Business Loan,109386,20.7,Default,2024-07-21
+933,Kisumu,Agri-Loan,75596,19.6,Active,2024-07-22
+934,Mombasa,Agri-Loan,121248,20.3,Active,2024-07-23
+935,Mombasa,Agri-Loan,107206,15.2,Active,2024-07-24
+936,Nairobi,Agri-Loan,45180,24.0,Active,2024-07-25
+937,Mombasa,Business Loan,113932,18.0,Default,2024-07-26
+938,Kisumu,Agri-Loan,89823,19.3,Active,2024-07-27
+939,Mombasa,Business Loan,134134,20.3,Repaid,2024-07-28
+940,Kisumu,Agri-Loan,79280,20.5,Active,2024-07-29
+941,Mombasa,Business Loan,100984,12.3,Active,2024-07-30
+942,Kisumu,Agri-Loan,10987,18.0,Active,2024-07-31
+943,Kisumu,Business Loan,80418,20.0,Default,2024-08-01
+944,Kisumu,Emergency Loan,127446,24.1,Default,2024-08-02
+945,Nairobi,Agri-Loan,78644,23.6,Active,2024-08-03
+946,Mombasa,Emergency Loan,61188,18.0,Active,2024-08-04
+947,Kisumu,Agri-Loan,64646,14.8,Active,2024-08-05
+948,Nairobi,Agri-Loan,42785,19.3,Repaid,2024-08-06
+949,Nairobi,Business Loan,88791,20.6,Active,2024-08-07
+950,Mombasa,Business Loan,12327,21.8,Active,2024-08-08
+951,Kisumu,Business Loan,101086,20.9,Active,2024-08-09
+952,Mombasa,Agri-Loan,10603,13.9,Repaid,2024-08-10
+953,Nairobi,Agri-Loan,90331,24.2,Active,2024-08-11
+954,Kisumu,Agri-Loan,74061,14.9,Active,2024-08-12
+955,Mombasa,Business Loan,20753,16.5,Default,2024-08-13
+956,Kisumu,Agri-Loan,59955,13.3,Repaid,2024-08-14
+957,Nairobi,Business Loan,64820,24.5,Repaid,2024-08-15
+958,Kisumu,Agri-Loan,29651,16.1,Default,2024-08-16
+959,Kisumu,Emergency Loan,6332,13.5,Active,2024-08-17
+960,Nairobi,Agri-Loan,115997,24.4,Active,2024-08-18
+961,Kisumu,Business Loan,101568,12.8,Active,2024-08-19
+962,Kisumu,Agri-Loan,78144,21.9,Repaid,2024-08-20
+963,Mombasa,Business Loan,83557,20.2,Active,2024-08-21
+964,Kisumu,Agri-Loan,90420,21.0,Active,2024-08-22
+965,Nairobi,Agri-Loan,113427,23.0,Active,2024-08-23
+966,Nairobi,Business Loan,41702,18.7,Active,2024-08-24
+967,Mombasa,Business Loan,117526,17.9,Default,2024-08-25
+968,Nairobi,Business Loan,126773,15.8,Default,2024-08-26
+969,Mombasa,Agri-Loan,68911,20.6,Active,2024-08-27
+970,Nairobi,Emergency Loan,98517,22.2,Active,2024-08-28
+971,Mombasa,Business Loan,98987,17.0,Active,2024-08-29
+972,Kisumu,Business Loan,88194,17.5,Active,2024-08-30
+973,Nairobi,Agri-Loan,131619,22.5,Active,2024-08-31
+974,Nairobi,Business Loan,75494,15.8,Active,2024-09-01
+975,Mombasa,Business Loan,81039,15.0,Default,2024-09-02
+976,Mombasa,Business Loan,128647,16.9,Repaid,2024-09-03
+977,Nairobi,Agri-Loan,103844,12.9,Active,2024-09-04
+978,Kisumu,Business Loan,138785,20.0,Active,2024-09-05
+979,Mombasa,Agri-Loan,30174,19.6,Default,2024-09-06
+980,Mombasa,Business Loan,24347,18.2,Default,2024-09-07
+981,Kisumu,Agri-Loan,143542,20.7,Active,2024-09-08
+982,Kisumu,Agri-Loan,14116,14.9,Default,2024-09-09
+983,Kisumu,Business Loan,122035,15.5,Default,2024-09-10
+984,Nairobi,Emergency Loan,8762,15.2,Repaid,2024-09-11
+985,Mombasa,Business Loan,100316,19.1,Repaid,2024-09-12
+986,Nairobi,Business Loan,31626,20.4,Repaid,2024-09-13
+987,Mombasa,Business Loan,61521,12.6,Default,2024-09-14
+988,Mombasa,Business Loan,117859,17.1,Repaid,2024-09-15
+989,Nairobi,Business Loan,135229,21.2,Active,2024-09-16
+990,Nairobi,Business Loan,62942,24.5,Repaid,2024-09-17
+991,Kisumu,Agri-Loan,126523,13.2,Repaid,2024-09-18
+992,Nairobi,Agri-Loan,73781,18.0,Active,2024-09-19
+993,Mombasa,Business Loan,24823,17.5,Default,2024-09-20
+994,Mombasa,Agri-Loan,129365,19.8,Default,2024-09-21
+995,Nairobi,Agri-Loan,20291,22.5,Active,2024-09-22
+996,Mombasa,Business Loan,100026,19.9,Active,2024-09-23
+997,Mombasa,Business Loan,69728,15.0,Active,2024-09-24
+998,Kisumu,Agri-Loan,102842,19.4,Active,2024-09-25
+999,Kisumu,Agri-Loan,96570,12.7,Default,2024-09-26
